@@ -1,0 +1,14 @@
+{
+    "run_name": "best_run_4_esarsa",
+    "hyperparameters": {
+        "learning_rate": 0.08322867925520874,
+        "learning_rate_decay": 0.95,
+        "lr_episodes_decay": 5000,
+        "discount_rate": 0.9,
+        "epsilon": 0.3,
+        "algo_name": "esarsa",
+        "avg_reward": 0.93
+    },
+    "avg_reward": 0.92,
+    "avg_steps": 122.69
+}

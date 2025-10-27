@@ -1,0 +1,14 @@
+{
+    "run_name": "best_run_2_sarsa",
+    "hyperparameters": {
+        "learning_rate": 0.03454980882707424,
+        "learning_rate_decay": 0.97,
+        "lr_episodes_decay": 5000,
+        "discount_rate": 0.9400000000000001,
+        "epsilon": 0.2,
+        "algo_name": "sarsa",
+        "avg_reward": 0.82
+    },
+    "avg_reward": 0.77,
+    "avg_steps": 118.68
+}

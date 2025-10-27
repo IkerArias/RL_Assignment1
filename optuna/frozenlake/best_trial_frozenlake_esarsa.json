@@ -1,0 +1,7 @@
+{
+    "learning_rate": 0.08322867925520874,
+    "learning_rate_decay": 0.95,
+    "lr_episodes_decay": 5000,
+    "discount_rate": 0.9,
+    "epsilon": 0.3
+}
